@@ -1,4 +1,8 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/main.dir/Box.cpp.obj"
+  "CMakeFiles/main.dir/Box.cpp.obj.d"
+  "CMakeFiles/main.dir/Map.cpp.obj"
+  "CMakeFiles/main.dir/Map.cpp.obj.d"
   "CMakeFiles/main.dir/Object.cpp.obj"
   "CMakeFiles/main.dir/Object.cpp.obj.d"
   "CMakeFiles/main.dir/main.cpp.obj"

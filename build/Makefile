@@ -277,6 +277,54 @@ install_prep/all: cmake_check_build_system
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 install_prep/all
 .PHONY : install_prep/all
 
+Box.obj: Box.cpp.obj
+.PHONY : Box.obj
+
+# target to build an object file
+Box.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/Box.cpp.obj
+.PHONY : Box.cpp.obj
+
+Box.i: Box.cpp.i
+.PHONY : Box.i
+
+# target to preprocess a source file
+Box.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/Box.cpp.i
+.PHONY : Box.cpp.i
+
+Box.s: Box.cpp.s
+.PHONY : Box.s
+
+# target to generate assembly for a file
+Box.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/Box.cpp.s
+.PHONY : Box.cpp.s
+
+Map.obj: Map.cpp.obj
+.PHONY : Map.obj
+
+# target to build an object file
+Map.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/Map.cpp.obj
+.PHONY : Map.cpp.obj
+
+Map.i: Map.cpp.i
+.PHONY : Map.i
+
+# target to preprocess a source file
+Map.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/Map.cpp.i
+.PHONY : Map.cpp.i
+
+Map.s: Map.cpp.s
+.PHONY : Map.s
+
+# target to generate assembly for a file
+Map.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/Map.cpp.s
+.PHONY : Map.cpp.s
+
 Object.obj: Object.cpp.obj
 .PHONY : Object.obj
 
@@ -369,6 +417,12 @@ help:
 	@echo ... glfw
 	@echo ... main
 	@echo ... raylib
+	@echo ... Box.obj
+	@echo ... Box.i
+	@echo ... Box.s
+	@echo ... Map.obj
+	@echo ... Map.i
+	@echo ... Map.s
 	@echo ... Object.obj
 	@echo ... Object.i
 	@echo ... Object.s

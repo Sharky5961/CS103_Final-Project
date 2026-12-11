@@ -23,6 +23,8 @@ target_link_libraries(example PRIVATE raylib)
 add_executable(
     main main.cpp
     Object Object.cpp
+    Box Box.cpp
+    Map Map.cpp
 )
 
 target_link_libraries(main PRIVATE raylib)

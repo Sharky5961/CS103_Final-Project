@@ -34,7 +34,6 @@ int main() {
     Texture2D photo = LoadTexture("cats-img.jpg");
     Music song = LoadMusicStream("Audio\\bossa-shop.mp3");
 
-
     if (photo.id == 0) {
         CloseWindow();
         return -1;

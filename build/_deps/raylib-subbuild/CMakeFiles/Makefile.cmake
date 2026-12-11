@@ -7,10 +7,8 @@ set(CMAKE_DEPENDS_GENERATOR "MinGW Makefiles")
 # The top level Makefile was generated from the following files:
 set(CMAKE_MAKEFILE_DEPENDS
   "CMakeCache.txt"
-  "C:/CMake/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake"
   "C:/CMake/share/cmake-4.5/Modules/CMakeGenericSystem.cmake"
   "C:/CMake/share/cmake-4.5/Modules/CMakeInitializeConfigs.cmake"
-  "C:/CMake/share/cmake-4.5/Modules/CMakeSystem.cmake.in"
   "C:/CMake/share/cmake-4.5/Modules/CMakeSystemSpecificInformation.cmake"
   "C:/CMake/share/cmake-4.5/Modules/CMakeSystemSpecificInitialize.cmake"
   "C:/CMake/share/cmake-4.5/Modules/ExternalProject.cmake"
@@ -38,7 +36,6 @@ set(CMAKE_MAKEFILE_OUTPUTS
 
 # Byproducts of CMake generate step:
 set(CMAKE_MAKEFILE_PRODUCTS
-  "CMakeFiles/4.5.0/CMakeSystem.cmake"
   "raylib-populate-prefix/tmp/raylib-populate-mkdirs.cmake"
   "raylib-populate-prefix/src/raylib-populate-stamp/download-raylib-populate.cmake"
   "raylib-populate-prefix/src/raylib-populate-stamp/verify-raylib-populate.cmake"

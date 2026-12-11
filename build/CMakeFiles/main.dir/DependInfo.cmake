@@ -8,6 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "C:/Users/David/Projects/CS103_Final-Project/Box.cpp" "CMakeFiles/main.dir/Box.cpp.obj" "gcc" "CMakeFiles/main.dir/Box.cpp.obj.d"
+  "C:/Users/David/Projects/CS103_Final-Project/Map.cpp" "CMakeFiles/main.dir/Map.cpp.obj" "gcc" "CMakeFiles/main.dir/Map.cpp.obj.d"
   "C:/Users/David/Projects/CS103_Final-Project/Object.cpp" "CMakeFiles/main.dir/Object.cpp.obj" "gcc" "CMakeFiles/main.dir/Object.cpp.obj.d"
   "C:/Users/David/Projects/CS103_Final-Project/main.cpp" "CMakeFiles/main.dir/main.cpp.obj" "gcc" "CMakeFiles/main.dir/main.cpp.obj.d"
   )
