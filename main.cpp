@@ -1,3 +1,4 @@
+#include <cctype>
 #include <iostream>
 #include <fstream>
 #include <vector>
@@ -8,7 +9,14 @@
 
 using namespace std;
 
-vector<const char*> readUrls(string url, string filetype) {
+/* Debugging w/ Claude
+ *  The query is pretty long, but main point was when loading up files
+ *  the image id wouldn't be obtained.
+ *
+ *  Suggestion was just to do c_str() at call site
+ */
+
+vector<string> readUrl(string url, string slash, string filetype) {
     ifstream inputFile;
 
     inputFile.open( (url + ".txt").c_str() );
@@ -18,19 +26,13 @@ vector<const char*> readUrls(string url, string filetype) {
 
     while(!inputFile.fail()) {
         inputFile >> tmpUrl;
-        urlObjects.push_back(url + "\\" + tmpUrl + "." + filetype);
+        urlObjects.push_back(url + slash + tmpUrl + "." + filetype);
     }
 
     inputFile.close();
     urlObjects.pop_back();
 
-    vector<const char*> urlAssets( urlObjects.size() );
-
-    for (int i = 0; i < urlAssets.size(); i++) {
-        urlAssets[i] = urlObjects[i].c_str();
-    }
-
-    return urlAssets;
+    return urlObjects;
 }
 
 vector<int> movePlayer(int key, int x, int y, int width, int height) {
@@ -62,11 +64,29 @@ vector<int> movePlayer(int key, int x, int y, int width, int height) {
 
 int main() {
 
+    string slash;
+    cout << "Are you a window or linux user? " << endl;
+    cin >> slash;
+
+    if (tolower(slash[0]) == 'w') {
+        slash = "\\";
+    }
+    else {
+        slash = "/";
+    }
+
+    vector<string> Assets = readUrl("Assets", slash, "png");
+    vector<string> Audio  = readUrl("Audio" , slash, "png");
+
     /* raylib graphics + games library: open a window, size 1000x800 pixels */
     InitWindow(1200, 800, "Final Project");
 
-    vector<const char*> Assets = readUrls("Assets", "png");
-    vector<const char*> Audio = readUrls("Audio", "mp3");
+    Texture2D tmp = LoadTexture(Assets[0].c_str());
+
+    if (tmp.id == 0) {
+        CloseWindow();
+        return -1;
+    }
 
     // FPS = frame rate, 30 per second, caps the window rendering
     SetTargetFPS(30);
@@ -138,6 +158,8 @@ int main() {
     }
 
     CloseWindow();
+    UnloadTexture(tmp);
+
     delete playerBox;
 
     return 0;
