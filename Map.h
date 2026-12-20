@@ -1,5 +1,4 @@
 #pragma once
-#include <iostream>
 #include <vector>
 #include "Box.h"
 
@@ -8,15 +7,21 @@ using namespace std;
 class Map {
     public:
         Map();
-        Map(int width, int height, int boxSize);
+        Map(vector<Box> map); // prebuilt map
+        Map(vector<vector<Box>> map); // legacy support (first iteration)
+        Map(int width, int height, int boxSize); // builds by w*h/boxSize
 
-        vector<vector<Box>> &getGrid();
+        vector<Box> &getGrid();
+        vector<vector<Box>> get2DGrid(); // legacy support
 
         int getWidth();
         int getHeight();
 
+        void addBox(Box box);
+        void addBox(int x, int y, int size);
+
     private:
         int width;
         int height;
-        vector<vector<Box>> map;
+        vector<Box> map;
 };

@@ -14,6 +14,6 @@ class Box {
         void clearEntity();
 
     private:
-        Rectangle box;
+        Rectangle box; // has x, y component
         int entity;
 };
