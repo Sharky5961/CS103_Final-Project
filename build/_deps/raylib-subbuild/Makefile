@@ -44,9 +44,6 @@ cmake_force:
 #=============================================================================
 # Set environment variables for the build.
 
-# Prefix for USES_TERMINAL recipes under output sync.
-CMAKE_USES_TERMINAL_PREFIX =
-
 SHELL = cmd.exe
 
 # The CMake executable.
@@ -59,10 +56,10 @@ RM = C:\CMake\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild
+CMAKE_SOURCE_DIR = C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild
+CMAKE_BINARY_DIR = C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -70,7 +67,7 @@ CMAKE_BINARY_DIR = C:\Users\David\Projects\CS103_Final-Project\build\_deps\rayli
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake cache editor..."
-	$(CMAKE_USES_TERMINAL_PREFIX)C:\CMake\bin\cmake-gui.exe -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+	C:\CMake\bin\cmake-gui.exe -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
 .PHONY : edit_cache
 
 # Special rule for the target edit_cache
@@ -80,7 +77,7 @@ edit_cache/fast: edit_cache
 # Special rule for the target rebuild_cache
 rebuild_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake to regenerate build system..."
-	$(CMAKE_USES_TERMINAL_PREFIX)C:\CMake\bin\cmake.exe --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+	C:\CMake\bin\cmake.exe --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
 .PHONY : rebuild_cache
 
 # Special rule for the target rebuild_cache
@@ -89,16 +86,16 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\\CMakeFiles\progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\\CMakeFiles\progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles 0
 .PHONY : all
 
 # The main codegen target
 codegen: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\\CMakeFiles\progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\\CMakeFiles\progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 codegen
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles 0
 .PHONY : codegen
 
 # The main clean target

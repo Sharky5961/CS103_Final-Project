@@ -14,6 +14,6 @@ class Box {
         void clearEntity();
 
     private:
-        Rectangle box; // has x, y component
+        Rectangle box; // has x, y, width, height componenet in struct (public)
         int entity;
 };

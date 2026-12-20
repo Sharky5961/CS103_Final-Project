@@ -40,9 +40,6 @@ cmake_force:
 #=============================================================================
 # Set environment variables for the build.
 
-# Prefix for USES_TERMINAL recipes under output sync.
-CMAKE_USES_TERMINAL_PREFIX =
-
 SHELL = cmd.exe
 
 # The CMake executable.
@@ -55,10 +52,10 @@ RM = C:\CMake\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild
+CMAKE_SOURCE_DIR = C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild
+CMAKE_BINARY_DIR = C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild
 
 # Utility rule file for raylib-populate.
 
@@ -79,57 +76,57 @@ CMakeFiles/raylib-populate-complete: raylib-populate-prefix/src/raylib-populate-
 CMakeFiles/raylib-populate-complete: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-build
 CMakeFiles/raylib-populate-complete: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-install
 CMakeFiles/raylib-populate-complete: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-test
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Completed 'raylib-populate'"
-	C:\CMake\bin\cmake.exe -E make_directory C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/CMakeFiles
-	C:\CMake\bin\cmake.exe -E touch C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/CMakeFiles/raylib-populate-complete
-	C:\CMake\bin\cmake.exe -E touch C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-done
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Completed 'raylib-populate'"
+	C:\CMake\bin\cmake.exe -E make_directory C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/CMakeFiles
+	C:\CMake\bin\cmake.exe -E touch C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/CMakeFiles/raylib-populate-complete
+	C:\CMake\bin\cmake.exe -E touch C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-done
 
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-build: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-configure
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "No build step for 'raylib-populate'"
-	cd /d C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E echo_append
-	cd /d C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E touch C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "No build step for 'raylib-populate'"
+	cd /d C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E echo_append
+	cd /d C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E touch C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-build
 
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-configure: raylib-populate-prefix/tmp/raylib-populate-cfgcmd.txt
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-configure: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-patch
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "No configure step for 'raylib-populate'"
-	cd /d C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E echo_append
-	cd /d C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E touch C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-configure
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "No configure step for 'raylib-populate'"
+	cd /d C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E echo_append
+	cd /d C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E touch C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-configure
 
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-download: raylib-populate-prefix/src/raylib-populate-stamp/download-raylib-populate.cmake
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-download: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-urlinfo.txt
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-download: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-mkdir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Performing download step (download, verify and extract) for 'raylib-populate'"
-	$(CMAKE_USES_TERMINAL_PREFIX)cd /d C:\Users\David\Projects\CS103_Final-Project\build\_deps && C:\CMake\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/download-raylib-populate.cmake
-	$(CMAKE_USES_TERMINAL_PREFIX)cd /d C:\Users\David\Projects\CS103_Final-Project\build\_deps && C:\CMake\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/verify-raylib-populate.cmake
-	$(CMAKE_USES_TERMINAL_PREFIX)cd /d C:\Users\David\Projects\CS103_Final-Project\build\_deps && C:\CMake\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/extract-raylib-populate.cmake
-	$(CMAKE_USES_TERMINAL_PREFIX)cd /d C:\Users\David\Projects\CS103_Final-Project\build\_deps && C:\CMake\bin\cmake.exe -E touch C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-download
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Performing download step (download, verify and extract) for 'raylib-populate'"
+	cd /d C:\Users\David\Downloads\CS103_Final-Project\build\_deps && C:\CMake\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/download-raylib-populate.cmake
+	cd /d C:\Users\David\Downloads\CS103_Final-Project\build\_deps && C:\CMake\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/verify-raylib-populate.cmake
+	cd /d C:\Users\David\Downloads\CS103_Final-Project\build\_deps && C:\CMake\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/extract-raylib-populate.cmake
+	cd /d C:\Users\David\Downloads\CS103_Final-Project\build\_deps && C:\CMake\bin\cmake.exe -E touch C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-download
 
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-install: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "No install step for 'raylib-populate'"
-	cd /d C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E echo_append
-	cd /d C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E touch C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-install
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "No install step for 'raylib-populate'"
+	cd /d C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E echo_append
+	cd /d C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E touch C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-install
 
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-mkdir:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Creating directories for 'raylib-populate'"
-	C:\CMake\bin\cmake.exe -Dcfgdir= -P C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/tmp/raylib-populate-mkdirs.cmake
-	C:\CMake\bin\cmake.exe -E touch C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-mkdir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Creating directories for 'raylib-populate'"
+	C:\CMake\bin\cmake.exe -Dcfgdir= -P C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/tmp/raylib-populate-mkdirs.cmake
+	C:\CMake\bin\cmake.exe -E touch C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-mkdir
 
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-patch: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-patch-info.txt
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-patch: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-update
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "No patch step for 'raylib-populate'"
-	$(CMAKE_USES_TERMINAL_PREFIX)C:\CMake\bin\cmake.exe -E echo_append
-	$(CMAKE_USES_TERMINAL_PREFIX)C:\CMake\bin\cmake.exe -E touch C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-patch
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "No patch step for 'raylib-populate'"
+	C:\CMake\bin\cmake.exe -E echo_append
+	C:\CMake\bin\cmake.exe -E touch C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-patch
 
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-test: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-install
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "No test step for 'raylib-populate'"
-	cd /d C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E echo_append
-	cd /d C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E touch C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-test
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "No test step for 'raylib-populate'"
+	cd /d C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E echo_append
+	cd /d C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-build && C:\CMake\bin\cmake.exe -E touch C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-test
 
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-update: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-update-info.txt
 raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-update: raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-download
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "No update step for 'raylib-populate'"
-	$(CMAKE_USES_TERMINAL_PREFIX)C:\CMake\bin\cmake.exe -E echo_append
-	$(CMAKE_USES_TERMINAL_PREFIX)C:\CMake\bin\cmake.exe -E touch C:/Users/David/Projects/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-update
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "No update step for 'raylib-populate'"
+	C:\CMake\bin\cmake.exe -E echo_append
+	C:\CMake\bin\cmake.exe -E touch C:/Users/David/Downloads/CS103_Final-Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-update
 
 CMakeFiles/raylib-populate.dir/codegen:
 .PHONY : CMakeFiles/raylib-populate.dir/codegen
@@ -156,6 +153,6 @@ CMakeFiles/raylib-populate.dir/clean:
 .PHONY : CMakeFiles/raylib-populate.dir/clean
 
 CMakeFiles/raylib-populate.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild C:\Users\David\Projects\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles\raylib-populate.dir\DependInfo.cmake "--color=$(COLOR)" raylib-populate
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild C:\Users\David\Downloads\CS103_Final-Project\build\_deps\raylib-subbuild\CMakeFiles\raylib-populate.dir\DependInfo.cmake "--color=$(COLOR)" raylib-populate
 .PHONY : CMakeFiles/raylib-populate.dir/depend
 

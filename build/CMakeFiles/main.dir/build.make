@@ -40,9 +40,6 @@ cmake_force:
 #=============================================================================
 # Set environment variables for the build.
 
-# Prefix for USES_TERMINAL recipes under output sync.
-CMAKE_USES_TERMINAL_PREFIX =
-
 SHELL = cmd.exe
 
 # The CMake executable.
@@ -55,10 +52,10 @@ RM = C:\CMake\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\David\Projects\CS103_Final-Project
+CMAKE_SOURCE_DIR = C:\Users\David\Downloads\CS103_Final-Project
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\David\Projects\CS103_Final-Project\build
+CMAKE_BINARY_DIR = C:\Users\David\Downloads\CS103_Final-Project\build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/main.dir/depend.make
@@ -76,63 +73,63 @@ CMakeFiles/main.dir/codegen:
 
 CMakeFiles/main.dir/main.cpp.obj: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/main.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
-CMakeFiles/main.dir/main.cpp.obj: C:/Users/David/Projects/CS103_Final-Project/main.cpp
+CMakeFiles/main.dir/main.cpp.obj: C:/Users/David/Downloads/CS103_Final-Project/main.cpp
 CMakeFiles/main.dir/main.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/main.dir/main.cpp.obj"
-	C:\Users\David\AppData\Local\Microsoft\WinGet\Packages\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\llvm-mingw-20261020-ucrt-x86_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/main.cpp.obj -MF CMakeFiles\main.dir\main.cpp.obj.d -o CMakeFiles\main.dir\main.cpp.obj -c C:\Users\David\Projects\CS103_Final-Project\main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/main.dir/main.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/main.cpp.obj -MF CMakeFiles\main.dir\main.cpp.obj.d -o CMakeFiles\main.dir\main.cpp.obj -c C:\Users\David\Downloads\CS103_Final-Project\main.cpp
 
 CMakeFiles/main.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/main.cpp.i"
-	C:\Users\David\AppData\Local\Microsoft\WinGet\Packages\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\llvm-mingw-20261020-ucrt-x86_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\David\Projects\CS103_Final-Project\main.cpp > CMakeFiles\main.dir\main.cpp.i
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\David\Downloads\CS103_Final-Project\main.cpp > CMakeFiles\main.dir\main.cpp.i
 
 CMakeFiles/main.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/main.cpp.s"
-	C:\Users\David\AppData\Local\Microsoft\WinGet\Packages\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\llvm-mingw-20261020-ucrt-x86_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\David\Projects\CS103_Final-Project\main.cpp -o CMakeFiles\main.dir\main.cpp.s
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\David\Downloads\CS103_Final-Project\main.cpp -o CMakeFiles\main.dir\main.cpp.s
 
 CMakeFiles/main.dir/Object.cpp.obj: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/Object.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
-CMakeFiles/main.dir/Object.cpp.obj: C:/Users/David/Projects/CS103_Final-Project/Object.cpp
+CMakeFiles/main.dir/Object.cpp.obj: C:/Users/David/Downloads/CS103_Final-Project/Object.cpp
 CMakeFiles/main.dir/Object.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/main.dir/Object.cpp.obj"
-	C:\Users\David\AppData\Local\Microsoft\WinGet\Packages\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\llvm-mingw-20261020-ucrt-x86_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/Object.cpp.obj -MF CMakeFiles\main.dir\Object.cpp.obj.d -o CMakeFiles\main.dir\Object.cpp.obj -c C:\Users\David\Projects\CS103_Final-Project\Object.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/main.dir/Object.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/Object.cpp.obj -MF CMakeFiles\main.dir\Object.cpp.obj.d -o CMakeFiles\main.dir\Object.cpp.obj -c C:\Users\David\Downloads\CS103_Final-Project\Object.cpp
 
 CMakeFiles/main.dir/Object.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/Object.cpp.i"
-	C:\Users\David\AppData\Local\Microsoft\WinGet\Packages\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\llvm-mingw-20261020-ucrt-x86_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\David\Projects\CS103_Final-Project\Object.cpp > CMakeFiles\main.dir\Object.cpp.i
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\David\Downloads\CS103_Final-Project\Object.cpp > CMakeFiles\main.dir\Object.cpp.i
 
 CMakeFiles/main.dir/Object.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/Object.cpp.s"
-	C:\Users\David\AppData\Local\Microsoft\WinGet\Packages\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\llvm-mingw-20261020-ucrt-x86_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\David\Projects\CS103_Final-Project\Object.cpp -o CMakeFiles\main.dir\Object.cpp.s
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\David\Downloads\CS103_Final-Project\Object.cpp -o CMakeFiles\main.dir\Object.cpp.s
 
 CMakeFiles/main.dir/Box.cpp.obj: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/Box.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
-CMakeFiles/main.dir/Box.cpp.obj: C:/Users/David/Projects/CS103_Final-Project/Box.cpp
+CMakeFiles/main.dir/Box.cpp.obj: C:/Users/David/Downloads/CS103_Final-Project/Box.cpp
 CMakeFiles/main.dir/Box.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/main.dir/Box.cpp.obj"
-	C:\Users\David\AppData\Local\Microsoft\WinGet\Packages\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\llvm-mingw-20261020-ucrt-x86_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/Box.cpp.obj -MF CMakeFiles\main.dir\Box.cpp.obj.d -o CMakeFiles\main.dir\Box.cpp.obj -c C:\Users\David\Projects\CS103_Final-Project\Box.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/main.dir/Box.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/Box.cpp.obj -MF CMakeFiles\main.dir\Box.cpp.obj.d -o CMakeFiles\main.dir\Box.cpp.obj -c C:\Users\David\Downloads\CS103_Final-Project\Box.cpp
 
 CMakeFiles/main.dir/Box.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/Box.cpp.i"
-	C:\Users\David\AppData\Local\Microsoft\WinGet\Packages\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\llvm-mingw-20261020-ucrt-x86_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\David\Projects\CS103_Final-Project\Box.cpp > CMakeFiles\main.dir\Box.cpp.i
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\David\Downloads\CS103_Final-Project\Box.cpp > CMakeFiles\main.dir\Box.cpp.i
 
 CMakeFiles/main.dir/Box.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/Box.cpp.s"
-	C:\Users\David\AppData\Local\Microsoft\WinGet\Packages\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\llvm-mingw-20261020-ucrt-x86_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\David\Projects\CS103_Final-Project\Box.cpp -o CMakeFiles\main.dir\Box.cpp.s
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\David\Downloads\CS103_Final-Project\Box.cpp -o CMakeFiles\main.dir\Box.cpp.s
 
 CMakeFiles/main.dir/Map.cpp.obj: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/Map.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
-CMakeFiles/main.dir/Map.cpp.obj: C:/Users/David/Projects/CS103_Final-Project/Map.cpp
+CMakeFiles/main.dir/Map.cpp.obj: C:/Users/David/Downloads/CS103_Final-Project/Map.cpp
 CMakeFiles/main.dir/Map.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/main.dir/Map.cpp.obj"
-	C:\Users\David\AppData\Local\Microsoft\WinGet\Packages\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\llvm-mingw-20261020-ucrt-x86_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/Map.cpp.obj -MF CMakeFiles\main.dir\Map.cpp.obj.d -o CMakeFiles\main.dir\Map.cpp.obj -c C:\Users\David\Projects\CS103_Final-Project\Map.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/main.dir/Map.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/Map.cpp.obj -MF CMakeFiles\main.dir\Map.cpp.obj.d -o CMakeFiles\main.dir\Map.cpp.obj -c C:\Users\David\Downloads\CS103_Final-Project\Map.cpp
 
 CMakeFiles/main.dir/Map.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/Map.cpp.i"
-	C:\Users\David\AppData\Local\Microsoft\WinGet\Packages\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\llvm-mingw-20261020-ucrt-x86_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\David\Projects\CS103_Final-Project\Map.cpp > CMakeFiles\main.dir\Map.cpp.i
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\David\Downloads\CS103_Final-Project\Map.cpp > CMakeFiles\main.dir\Map.cpp.i
 
 CMakeFiles/main.dir/Map.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/Map.cpp.s"
-	C:\Users\David\AppData\Local\Microsoft\WinGet\Packages\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\llvm-mingw-20261020-ucrt-x86_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\David\Projects\CS103_Final-Project\Map.cpp -o CMakeFiles\main.dir\Map.cpp.s
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\David\Downloads\CS103_Final-Project\Map.cpp -o CMakeFiles\main.dir\Map.cpp.s
 
 # Object files for target main
 main_OBJECTS = \
@@ -153,7 +150,7 @@ main.exe: _deps/raylib-build/raylib/libraylib.a
 main.exe: CMakeFiles/main.dir/linkLibs.rsp
 main.exe: CMakeFiles/main.dir/objects1.rsp
 main.exe: CMakeFiles/main.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\David\Projects\CS103_Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable main.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\David\Downloads\CS103_Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable main.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\main.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -165,6 +162,6 @@ CMakeFiles/main.dir/clean:
 .PHONY : CMakeFiles/main.dir/clean
 
 CMakeFiles/main.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\David\Projects\CS103_Final-Project C:\Users\David\Projects\CS103_Final-Project C:\Users\David\Projects\CS103_Final-Project\build C:\Users\David\Projects\CS103_Final-Project\build C:\Users\David\Projects\CS103_Final-Project\build\CMakeFiles\main.dir\DependInfo.cmake "--color=$(COLOR)" main
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\David\Downloads\CS103_Final-Project C:\Users\David\Downloads\CS103_Final-Project C:\Users\David\Downloads\CS103_Final-Project\build C:\Users\David\Downloads\CS103_Final-Project\build C:\Users\David\Downloads\CS103_Final-Project\build\CMakeFiles\main.dir\DependInfo.cmake "--color=$(COLOR)" main
 .PHONY : CMakeFiles/main.dir/depend
 
