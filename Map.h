@@ -1,15 +1,20 @@
 #pragma once
 #include <vector>
+#include <string>
 #include "Box.h"
+#include "raylib.h"
+
 
 using namespace std;
 
 class Map {
     public:
         Map();
-        Map(vector<Box> map); // prebuilt map
-        Map(vector<vector<Box>> map); // legacy support (first iteration)
-        Map(int width, int height, int boxSize); // builds by w*h/boxSize
+
+        //Map(); // prebuilt map
+        Map(vector<vector<Box>> map = {{}}, vector<Box> map1D = {}, const char* backgroundURL = ""); // legacy support (first iteration)
+
+        Map(int width = 0, int height = 0, int boxSize = 0, const char* backgroundURL = ""); // builds by w*h/boxSize
 
         vector<Box> &getGrid();
         vector<vector<Box>> get2DGrid(); // legacy support
@@ -17,11 +22,18 @@ class Map {
         int getWidth();
         int getHeight();
 
+        const char* getUrl();
+        Texture2D getBackground();
+
         void addBox(Box box);
         void addBox(int x, int y, int size);
 
     private:
+        const char* url;
+        Texture2D background;
+
         int width;
         int height;
+
         vector<Box> map;
 };

@@ -1,10 +1,37 @@
 #include <iostream>
+#include <fstream>
 #include <vector>
+
 #include "raylib.h"
 #include "Map.h"
 #include "Box.h"
 
 using namespace std;
+
+vector<const char*> loadUrl(string url, string filetype) {
+    ifstream inputFile;
+
+    inputFile.open( (url + ".txt").c_str() );
+
+    vector<string> urlObjects;
+    string tmpUrl;
+
+    while(!inputFile.fail()) {
+        inputFile >> tmpUrl;
+        urlObjects.push_back(url + "\\" + tmpUrl + "." + filetype);
+    }
+
+    inputFile.close();
+    urlObjects.pop_back();
+
+    vector<const char*> urlAssets( urlObjects.size() );
+
+    for (int i = 0; i < urlAssets.size(); i++) {
+        urlAssets[i] = urlObjects[i].c_str();
+    }
+
+    return urlAssets;
+}
 
 vector<int> movePlayer(int key, int x, int y, int width, int height) {
     vector <int> pos = {0, 0};
@@ -36,7 +63,10 @@ vector<int> movePlayer(int key, int x, int y, int width, int height) {
 int main() {
 
     /* raylib graphics + games library: open a window, size 1000x800 pixels */
-    InitWindow(1200, 800, "hackathon example");
+    InitWindow(1200, 800, "Final Project");
+
+    vector<const char*> Assets = loadUrl("Assets", "png");
+    vector<const char*> Audio = loadUrl("Audio", "mp3");
 
     // FPS = frame rate, 30 per second, caps the window rendering
     SetTargetFPS(30);
@@ -69,7 +99,7 @@ int main() {
 
         BeginDrawing();
 
-        ClearBackground(BLACK);
+        ClearBackground(WHITE);
 
         // player movement
 
@@ -92,12 +122,12 @@ int main() {
                 x = curr.getRectangle().x;
                 y = curr.getRectangle().y;
 
-                if ((i+j) % 2 == 0) {
+                /*if ((i+j) % 2 == 0) {
                     DrawRectangleRec(curr.getRectangle(), WHITE);
                 }
                 else {
                     DrawRectangleRec(curr.getRectangle(), GRAY);
-                }
+                }*/
                 if (curr.hasEntity()) {
                     DrawCircle(x + boxSize/2, y + boxSize/2, boxSize/2.f, BLACK);
                 }

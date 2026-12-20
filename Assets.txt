@@ -1,0 +1,11 @@
+bg0
+bg1
+char0
+char1
+char2
+char3
+char4
+char5
+gObj0
+gObj1
+gObj2

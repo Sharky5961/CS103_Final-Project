@@ -1,6 +1,6 @@
 #include "Map.h"
 #include "Box.h"
-#include <iostream>
+#include "raylib.h"
 
 using namespace std;
 
@@ -9,24 +9,33 @@ Map::Map() {
     height = 0;
 }
 
-Map::Map(vector<Box> map) {
-    this->map = map;
-}
+// Map::Map(vector<Box> map) {
+//     this->map = map;
+// }
 
-Map::Map(vector<vector<Box>> map) {
-    vector<Box> &classMap = this->map;
-    classMap.resize(0);
+Map::Map(vector<vector<Box>> map, vector<Box> map1D, const char* backgroundURL) {
 
-    // making 2D vector into 1D vector
-    int i, j;
-    for (i = 0; i < map.size(); i++) {
-        for (j = 0; j < map[i].size(); j++) {
-            classMap.push_back(map[i][j]);
+    if (map1D.size() == 0) {
+        vector<Box> &classMap = this->map;
+        classMap.resize(0);
+
+        // making 2D vector into 1D vector
+        int i, j;
+        for (i = 0; i < map.size(); i++) {
+            for (j = 0; j < map[i].size(); j++) {
+                classMap.push_back(map[i][j]);
+            }
         }
     }
+    else {
+        this->map = map1D;
+    }
+
+    this->url = backgroundURL;
+    background = LoadTexture(url);
 }
 
-Map::Map(int width, int height, int boxSize) {
+Map::Map(int width, int height, int boxSize, const char* backgroundURL) {
     width  = width / boxSize;
     height = height / boxSize;
 
@@ -46,7 +55,12 @@ Map::Map(int width, int height, int boxSize) {
 
     this->width  = width;
     this->height = height;
+
+    this->url = backgroundURL;
+    background = LoadTexture(url);
 }
+
+// GETTERS
 
 int Map::getWidth() {
     return width;
@@ -56,6 +70,16 @@ int Map::getHeight() {
     return height;
 }
 
+Texture2D Map::getBackground() {
+    return background;
+}
+
+const char* Map::getUrl() {
+    return url;
+}
+
+// ADDING BOX FUNCTIONS
+
 void Map::addBox(Box box) {
     map.push_back(box);
 }
@@ -63,6 +87,8 @@ void Map::addBox(Box box) {
 void Map::addBox(int x, int y, int size) {
     map.push_back(Box(x, y, size));
 }
+
+// GET GRID FUNCTIONS
 
 vector<Box> &Map::getGrid() {
     return map;
