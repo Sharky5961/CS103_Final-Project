@@ -34,6 +34,8 @@ vector<string> readUrl(string url, string filetype) {
     return urlObjects;
 }
 
+int entityAt(Box* &playerBox, int &player_x, int &player_y, Map &map);
+
 void movePlayer(Box* &playerBox, int &player_x, int &player_y, Map &map);
 
 int main() {
@@ -59,6 +61,8 @@ int main() {
     Box* playerBox = &map.boxAt(player_x, player_y);
 
     playerBox->setEntity();
+
+    map.boxAt(5, 5).setEntity(-1);
 
 // PROGRAM START
 
@@ -118,13 +122,16 @@ void movePlayer(Box* &playerBox, int &player_x, int &player_y, Map &map) {
 
     playerBox->clearEntity();
 
-    cout << playerBox->getEntity() << endl;
+    int nextBoxEntity = map.boxAt(player_x + x, player_y + y).getEntity();
 
-    player_x += x;
-    player_y += y;
+    if (nextBoxEntity == 0) {
+        player_x += x;
+        player_y += y;
 
-    playerBox = &map.boxAt(player_x, player_y);
+        playerBox = &map.boxAt(player_x, player_y);
+    }
 
     playerBox->setEntity();
+
 
 }

@@ -130,6 +130,10 @@ void Map::printMap() {
        if (map[i].getEntity() == 1) {
            DrawCircle(box.x + box.width/2, box.y + box.height/2, box.height/2.f, BLACK);
        }
+       if (map[i].getEntity() == -1) {
+           DrawRectangleRec(box, RED);
+       }
+
    }
 }
 
