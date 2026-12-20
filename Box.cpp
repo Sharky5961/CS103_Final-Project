@@ -13,12 +13,8 @@ Rectangle Box::getRectangle() {
     return box;
 }
 
-bool Box::hasEntity() {
-    if (entity == 0) {
-        return false;
-    }
-
-    return true;
+int Box::getEntity() {
+    return entity;
 }
 
 void Box::setEntity(int entity) {

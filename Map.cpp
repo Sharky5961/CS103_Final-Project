@@ -120,3 +120,19 @@ vector<vector<Box>> Map::get2DGrid() {
 
     return tmp;
 }
+
+void Map::printMap() {
+   for (int i = 0; i < map.size(); i++) {
+       Rectangle box = map[i].getRectangle();
+       // DrawRectangleRec(box, GRAY);
+
+       // 1 = player
+       if (map[i].getEntity() == 1) {
+           DrawCircle(box.x + box.width/2, box.y + box.height/2, box.height/2.f, BLACK);
+       }
+   }
+}
+
+Box &Map::boxAt(int x, int y) {
+    return map[x * height + y];
+}

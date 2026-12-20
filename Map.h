@@ -1,6 +1,5 @@
 #pragma once
 #include <vector>
-#include <string>
 #include "Box.h"
 #include "raylib.h"
 
@@ -27,6 +26,9 @@ class Map {
 
         void addBox(Box box);
         void addBox(int x, int y, int size);
+
+        void printMap();
+        Box &boxAt(int x, int y);
 
     private:
         const char* url;

@@ -8,7 +8,7 @@ class Box {
 
         Rectangle getRectangle();
 
-        bool hasEntity();
+        int getEntity();
 
         void setEntity(int entity = 1);
         void clearEntity();

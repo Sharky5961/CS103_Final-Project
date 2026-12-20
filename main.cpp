@@ -1,4 +1,3 @@
-#include <cctype>
 #include <iostream>
 #include <fstream>
 #include <vector>
@@ -35,32 +34,7 @@ vector<string> readUrl(string url, string filetype) {
     return urlObjects;
 }
 
-vector<int> movePlayer(int key, int x, int y, int width, int height) {
-    vector <int> pos = {0, 0};
-
-    if (IsKeyReleased(KEY_UP) || IsKeyReleased(KEY_W)) {
-        if (y - 1 >= 0) {
-            pos[1] = -1;
-        }
-    }
-    if (IsKeyReleased(KEY_LEFT) || IsKeyReleased(KEY_A)) {
-        if (x - 1 >= 0) {
-            pos[0] = -1;
-        }
-    }
-    if (IsKeyReleased(KEY_DOWN) || IsKeyReleased(KEY_S)) {
-        if (y + 1 < height) {
-            pos[1] = 1; // moves "down" the array
-        }
-    }
-    if (IsKeyReleased(KEY_RIGHT) || IsKeyReleased(KEY_D)) {
-        if (x + 1 < width) {
-            pos[0] = 1; // moves "right" the array
-        }
-    }
-
-    return pos;
-}
+void movePlayer(Box* &playerBox, int &player_x, int &player_y, Map &map);
 
 int main() {
 
@@ -73,30 +47,21 @@ int main() {
     // FPS = frame rate, 30 per second, caps the window rendering
     SetTargetFPS(30);
 
-    // load a TEXTURE, an image that will fill a shape
-    /* more info: https://www.raylib.com/examples/textures/loader.html?name=textures_image_drawing */
+// BUILD MAP
 
-    /* opens the graphics library window! */
-
-    int x, y;
     const int boxSize = 100; // might need to resize window b/c box cut off for some values
-
-    int width, height;
-
-    width = GetScreenWidth()/boxSize;
-    height = GetScreenHeight()/boxSize;
 
     Map map(GetScreenWidth(), GetScreenHeight(), boxSize);
 
-    vector<vector<Box>> grid = map.get2DGrid();
+// PLAYER
 
-    int i, j;
     int player_x = 0, player_y = 0;
-    Box* playerBox = &grid[player_x][player_y];
+    Box* playerBox = &map.boxAt(player_x, player_y);
 
     playerBox->setEntity();
 
-    vector<int> move;
+// PROGRAM START
+
     while (!WindowShouldClose()) {
 
         BeginDrawing();
@@ -104,44 +69,62 @@ int main() {
         ClearBackground(WHITE);
 
         // player movement
+        movePlayer(playerBox, player_x, player_y, map);
 
-        move = movePlayer(GetKeyPressed(), player_x, player_y, width, height);
-
-        playerBox->clearEntity();
-
-        player_x += move[0];
-        player_y += move[1];
-
-        playerBox = &grid[player_x][player_y];
-
-        playerBox->setEntity();
-
-        // grid display
-        for (i = 0; i < grid.size(); i++) {
-            for (j = 0; j < grid[i].size(); j++) {
-                Box curr = grid[i][j];
-
-                x = curr.getRectangle().x;
-                y = curr.getRectangle().y;
-
-                /*if ((i+j) % 2 == 0) {
-                    DrawRectangleRec(curr.getRectangle(), WHITE);
-                }
-                else {
-                    DrawRectangleRec(curr.getRectangle(), GRAY);
-                }*/
-                if (curr.hasEntity()) {
-                    DrawCircle(x + boxSize/2, y + boxSize/2, boxSize/2.f, BLACK);
-                }
-            }
-        }
+        map.printMap();
 
         EndDrawing();
     }
+
+// PROGRAM END
 
     CloseWindow();
 
     delete playerBox;
 
     return 0;
+}
+
+/*  [ Claude ] suggestion of Box*& playerBox
+ *
+ *  Before, there was a trail as player maneuvers around the map,
+ *  fix takes out this issue
+ *
+ */
+
+void movePlayer(Box* &playerBox, int &player_x, int &player_y, Map &map) {
+    int x = 0, y = 0;
+
+    if (IsKeyReleased(KEY_UP) || IsKeyReleased(KEY_W)) {
+        if (player_y - 1 >= 0) {
+            y = -1;
+        }
+    }
+    if (IsKeyReleased(KEY_LEFT) || IsKeyReleased(KEY_A)) {
+        if (player_x - 1 >= 0) {
+            x = -1;
+        }
+    }
+    if (IsKeyReleased(KEY_DOWN) || IsKeyReleased(KEY_S)) {
+        if (player_y + 1 < map.getHeight()) {
+            y = 1; // moves "down" the array
+        }
+    }
+    if (IsKeyReleased(KEY_RIGHT) || IsKeyReleased(KEY_D)) {
+        if (player_x + 1 < map.getWidth()) {
+            x = 1; // moves "right" the array
+        }
+    }
+
+    playerBox->clearEntity();
+
+    cout << playerBox->getEntity() << endl;
+
+    player_x += x;
+    player_y += y;
+
+    playerBox = &map.boxAt(player_x, player_y);
+
+    playerBox->setEntity();
+
 }
