@@ -8,7 +8,7 @@
 
 using namespace std;
 
-vector<const char*> loadUrl(string url, string filetype) {
+vector<const char*> readUrls(string url, string filetype) {
     ifstream inputFile;
 
     inputFile.open( (url + ".txt").c_str() );
@@ -65,8 +65,8 @@ int main() {
     /* raylib graphics + games library: open a window, size 1000x800 pixels */
     InitWindow(1200, 800, "Final Project");
 
-    vector<const char*> Assets = loadUrl("Assets", "png");
-    vector<const char*> Audio = loadUrl("Audio", "mp3");
+    vector<const char*> Assets = readUrls("Assets", "png");
+    vector<const char*> Audio = readUrls("Audio", "mp3");
 
     // FPS = frame rate, 30 per second, caps the window rendering
     SetTargetFPS(30);
