@@ -1,4 +1,4 @@
-# 🌅 hackathon 3
+# 🌅 Final CS103 Project
 ## project structure
 - Usage of `Raylib` Library
 - `devcontainer`: some setup for running this project in VSCode/Github Codespaces
