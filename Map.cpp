@@ -133,10 +133,15 @@ void Map::printMap() {
             }
             case 1 : // player
             case 2 : // bartender
+            case 3 : // boss
             {
                 DrawTexturePro(image, source, box.getRectangle(), {0.0}, 0.0f, WHITE);
                 break;
             }
+
+            //case -5 :
+            //    DrawRectangleRec(box.getRectangle(), BLUE);
+            //    break;
 
         }
         if (box.getEntity() == 1) {

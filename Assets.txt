@@ -1,5 +1,7 @@
 bg0
 bg1
+bg2
+bg3
 char0
 char1
 char2

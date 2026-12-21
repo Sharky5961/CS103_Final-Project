@@ -32,7 +32,7 @@ int main() {
     // load a TEXTURE, an image that will fill a shape
     /* more info: https://www.raylib.com/examples/textures/loader.html?name=textures_image_drawing */
     Texture2D photo = LoadTexture("cats-img.jpg");
-    Music song = LoadMusicStream("Audio\\bossa-shop.mp3");
+    Music song = LoadMusicStream("Audio\\00.mp3");
 
     if (photo.id == 0) {
         CloseWindow();
