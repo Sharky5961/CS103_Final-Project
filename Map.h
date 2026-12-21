@@ -28,9 +28,16 @@ class Map {
         void addBox(int x, int y, int size);
 
         void printMap();
+        void printBackdrop(float width, float height, float x = 0, float y = 0);
+
         Box &boxAt(int x, int y);
+        void startAt(int x, int y);
+
+        vector<int> getStart();
 
     private:
+        vector<int> playerStart;
+
         const char* url;
         Texture2D background;
 

@@ -1,4 +1,5 @@
 #include "Box.h"
+#include "raylib.h"
 
 Box::Box() {}
 
@@ -22,4 +23,16 @@ void Box::setEntity(int entity) {
 }
 void Box::clearEntity() {
     this->entity = 0;
+}
+
+Texture2D Box::getImage() {
+    return image;
+}
+
+void Box::setImage(const char* url) {
+    image = LoadTexture(url);
+}
+
+void Box::clearImage() {
+    UnloadTexture(image);
 }

@@ -4,11 +4,6 @@
 
 Object::Object() {}
 
-Object::Object(float x, float y, int width, int height, Color color) {
-    this->image = nullptr;
-
-}
-
 Object::Object(const char *filePath, float x, float y, int width, int height) {
     // query: "change image size in raylib" || model: Gemini
     Image image = LoadImage(filePath);

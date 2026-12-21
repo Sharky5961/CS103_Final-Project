@@ -3,8 +3,10 @@
 #include <vector>
 
 #include "raylib.h"
+#include "Object.h"
 #include "Map.h"
 #include "Box.h"
+
 
 using namespace std;
 
@@ -38,10 +40,16 @@ int entityAt(Box* &playerBox, int &player_x, int &player_y, Map &map);
 
 void movePlayer(Box* &playerBox, int &player_x, int &player_y, Map &map);
 
-int main() {
+const vector<string> Assets = readUrl("Assets", "png");
+const vector<string> Audio  = readUrl("Audio" , "png");
 
-    vector<string> Assets = readUrl("Assets", "png");
-    vector<string> Audio  = readUrl("Audio" , "png");
+// BUILD MAP and SET MAP
+
+const int boxSize = 100; // might need to resize window b/c box cut off for some values
+
+vector<Map> maps;
+
+int main() {
 
     /* raylib graphics + games library: open a window, size 1000x800 pixels */
     InitWindow(1200, 800, "Final Project");
@@ -49,33 +57,83 @@ int main() {
     // FPS = frame rate, 30 per second, caps the window rendering
     SetTargetFPS(30);
 
-// BUILD MAP
+// GLOBAL MAP VECTOR
+    maps =
+{
+    Map(GetScreenWidth(), GetScreenHeight(), boxSize, Assets[0].c_str()),
+    Map(GetScreenWidth(), GetScreenHeight(), boxSize, Assets[1].c_str()),
+};
 
-    const int boxSize = 100; // might need to resize window b/c box cut off for some values
+// -------------------- SETTING UP MAP_1 --------------------
 
-    Map map(GetScreenWidth(), GetScreenHeight(), boxSize);
+    maps[0].startAt(0, 4);
 
-// PLAYER
+    int i, j;
+    for (i = 0; i < maps[0].getWidth() ; i++) {
+        maps[0].boxAt(i, 3).setEntity(-1); // check movement function (bottom) to learn entity numbers
+    }
+    maps[0].boxAt(7,3).setEntity(-2);
 
-    int player_x = 0, player_y = 0;
-    Box* playerBox = &map.boxAt(player_x, player_y);
+// -------------------- SETTING UP MAP_2 --------------------
+
+    maps[1].startAt(3, 5);
+
+    for (i = 0; i < maps[1].getWidth(); i++) {
+        for (j = 0; j < maps[1].getHeight() - 3 ; j++) {
+            Box& box = maps[1].boxAt(i, j);
+
+            box.clearEntity();
+            box.setEntity(-1); // check movement function (bottom) to learn entity numbers
+        }
+    }
+
+    // hard code
+    i = 6, j = 5;
+    maps[1].boxAt(i, j).setEntity(2);
+    maps[1].boxAt(i, j).setImage(Assets[6].c_str());
+
+// IMPORTANT FOR START UP
+
+    Map* map = &maps[0];
+
+    int player_x = map->getStart()[0], player_y = map->getStart()[1];
+    Box* playerBox = &map->boxAt(player_x, player_y);
 
     playerBox->setEntity();
 
-    map.boxAt(5, 5).setEntity(-1);
-
 // PROGRAM START
+
+    int width = GetScreenWidth(), height = GetScreenHeight();
+    Object startScreen("Assets/setting.png", width/2.f, height/3.f, width/3, height/4);
+
+    bool start = false;
+    string message = "Enter to start!";
 
     while (!WindowShouldClose()) {
 
         BeginDrawing();
 
-        ClearBackground(WHITE);
+        ClearBackground(LIGHTGRAY);
 
-        // player movement
-        movePlayer(playerBox, player_x, player_y, map);
+        if (!start) {
+            startScreen.updateImage();
 
-        map.printMap();
+            DrawText(message.c_str(), width/2 - message.size() * 13, height/1.5, 50, BLACK);
+
+            if (IsKeyReleased(KEY_ENTER)) {
+                start = true;
+            }
+        }
+
+        else {
+
+            map->printBackdrop(GetScreenWidth(), GetScreenHeight());
+            map->printMap();
+
+            // player movement
+            movePlayer(playerBox, player_x, player_y, *map);
+        }
+
 
         EndDrawing();
     }
@@ -120,18 +178,41 @@ void movePlayer(Box* &playerBox, int &player_x, int &player_y, Map &map) {
         }
     }
 
-    playerBox->clearEntity();
+    if (playerBox->getEntity() == -1) {
+        playerBox->setEntity(-1);
+    }
+    else {
+        playerBox->clearEntity();
+    }
+
+    playerBox->clearImage();
 
     int nextBoxEntity = map.boxAt(player_x + x, player_y + y).getEntity();
 
-    if (nextBoxEntity == 0) {
-        player_x += x;
-        player_y += y;
+    switch (nextBoxEntity) {
+        case 0 :
+        {
+            player_x += x;
+            player_y += y;
 
-        playerBox = &map.boxAt(player_x, player_y);
+            playerBox = &map.boxAt(player_x, player_y);
+
+            break;
+        }
+        case -1 : {
+            break; // is a boundary
+        }
+        case -2 : {
+
+            map = maps[1];
+            player_x = map.getStart()[0];
+            player_y = map.getStart()[1];
+
+            break;
+        }
     }
 
     playerBox->setEntity();
-
+    playerBox->setImage(Assets[3].c_str());
 
 }

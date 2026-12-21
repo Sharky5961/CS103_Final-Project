@@ -7,11 +7,8 @@ using namespace std;
 Map::Map() {
     width = 0;
     height = 0;
+    url = "";
 }
-
-// Map::Map(vector<Box> map) {
-//     this->map = map;
-// }
 
 Map::Map(vector<vector<Box>> map, vector<Box> map1D, const char* backgroundURL) {
 
@@ -122,21 +119,52 @@ vector<vector<Box>> Map::get2DGrid() {
 }
 
 void Map::printMap() {
-   for (int i = 0; i < map.size(); i++) {
-       Rectangle box = map[i].getRectangle();
-       // DrawRectangleRec(box, GRAY);
+    for (int i = 0; i < map.size(); i++) {
+        Box box = map[i];
 
-       // 1 = player
-       if (map[i].getEntity() == 1) {
-           DrawCircle(box.x + box.width/2, box.y + box.height/2, box.height/2.f, BLACK);
-       }
-       if (map[i].getEntity() == -1) {
-           DrawRectangleRec(box, RED);
-       }
+        Texture2D image = box.getImage();
+        Rectangle source = { 0, 0, (float)image.width, (float)image.height };
+
+        // 1 = player
+        switch (box.getEntity()) {
+            case -1 :
+            {
+                break; // boundary
+            }
+            case 1 : // player
+            case 2 : // bartender
+            {
+                DrawTexturePro(image, source, box.getRectangle(), {0.0}, 0.0f, WHITE);
+                break;
+            }
+
+        }
+        if (box.getEntity() == 1) {
+            DrawTexturePro(image, source, box.getRectangle(), {0.0}, 0.0f, WHITE);
+        }
+        if (box.getEntity() == -1) {    // in a boundary
+            // DrawRectangleRec(box.getRectangle(), RED);
+        }
 
    }
 }
 
+void Map::printBackdrop(float width, float height, float x, float y) {
+    Rectangle source = { x, y, (float)background.width, (float)background.height };
+    Rectangle dest   = { 0, 0, width, height};
+    DrawTexturePro(background, source, dest, {0, 0}, 0.0f, WHITE);
+}
+
+
 Box &Map::boxAt(int x, int y) {
     return map[x * height + y];
+}
+
+void Map::startAt(int x, int y) {
+    playerStart.push_back(x);
+    playerStart.push_back(y);
+}
+
+vector<int> Map::getStart() {
+    return playerStart;
 }
